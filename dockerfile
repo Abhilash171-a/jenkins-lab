@@ -1,4 +1,4 @@
 FROM python
-WORDKDIR /app
+WORKDIR /app
 COPY . /app
 CMD["python","hello.py"]
